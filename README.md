@@ -1,5 +1,7 @@
 # Tomato Leaf Disease Detection
-PyTorch (MobileNetV3, transfer learning), tuned with Optuna,
-tracked with MLflow on Databricks, web app using ONNX.
-Train: run train.py cell by cell in Google Colab (T4 GPU).
-Run app: cd web, pip install -r requirements.txt, then streamlit run app.py
+- Split the dataset into training and testing data.
+  Simra Raza – Model Development
+- Develop the deep learning model using PyTorch.
+- Train the model using Google Colab or Databricks.
+- Tune model parameters.
+- Evaluate accuracy and loss.
