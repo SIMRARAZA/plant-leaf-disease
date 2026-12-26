@@ -10,3 +10,10 @@ Shagufta Shahid– Dataset & Preprocessing
 - Organize healthy and diseased leaf images.
 - Perform image resizing and preprocessing.
 - Split the dataset into training and testing data.
+
+Hafsa Shafiq – MLflow & Final Results
+- Integrate MLflow for experiment tracking.
+- Record model parameters and evaluation metrics.
+- Compare model experiments.
+- Save the final trained model.
+- Prepare project results and presentation.
